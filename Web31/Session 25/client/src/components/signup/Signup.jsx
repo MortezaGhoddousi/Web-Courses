@@ -51,7 +51,7 @@ function Signup() {
                 });
                 navigate("/login");
             })
-            .catch((error) => {
+            .catch((error) => r
                 alert(error.response.data.message);
                 setData({ ...data, password: "", confirmPassword: "" });
             });

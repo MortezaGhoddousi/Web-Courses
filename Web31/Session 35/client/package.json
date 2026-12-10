@@ -1,0 +1,27 @@
+{
+    "name": "client",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "concurrently -p none \"serwist build --watch --config serwist.config.js\" \"next dev\"",
+        "build": "next build && serwist build --config serwist.config.js",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "next": "16.5.0",
+        "react": "19.3.1",
+        "react-dom": "19.3.1"
+    },
+    "devDependencies": {
+        "@serwist/cli": "^9.6.0",
+        "@serwist/next": "^9.6.0",
+        "@tailwindcss/turbopack": "4.3.3",
+        "concurrently": "^10.1.0",
+        "esbuild": "^0.28.2",
+        "eslint": "^10",
+        "eslint-config-next": "16.5.0",
+        "serwist": "^9.6.0",
+        "tailwindcss": "4.3.3"
+    }
+}
